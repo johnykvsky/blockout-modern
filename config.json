@@ -2,10 +2,10 @@
   "width": 7,
   "length": 7,
   "depth": 12,
-  "window_width": 1428,
+  "window_width": 1024,
   "window_height": 768,
-  "preview_next_piece": true,
-  "color_by_layer": false,
+  "preview_next_piece": false,
+  "color_by_layer": true,
   "difficulty": "easy",
   "step_times": {
     "easy": 5.51,

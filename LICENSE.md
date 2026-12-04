@@ -15,7 +15,7 @@ GNU General Public License for more details.
 ### Copyright & Attributions
 
 * **BlockOut Modern**: Copyright (C) 2026 johnykvsky.
-* **BlockOut II**: Copyright (C) 2007–2014 Jean-Luc Pons (`jlp_38@yahoo.com`).
+* **BlockOut II & Sound Assets (`assets/sounds/*.wav`)**: Copyright (C) 2007–2014 Jean-Luc Pons (`jlp_38@yahoo.com`), licensed under GPLv2 or later.
   * Home page: http://www.blockout.net/blockout2
   * SourceForge: http://sourceforge.net/projects/blockout
 * **Original BlockOut**: Original DOS game published by California Dreams in 1989.
@@ -25,7 +25,7 @@ GNU General Public License for more details.
 
 * **Raylib**: Copyright (C) 2013–2025 Ramon Santamaria (@raysan5).
   Licensed under an unmodified zlib/libpng license (compatible with GPLv2+).
-  See [`third_party/raylib/LICENSE`](third_party/raylib/LICENSE) for details.
+  See [Raylib LICENSE](https://github.com/raysan5/raylib/blob/master/LICENSE) (also placed at `third_party/raylib/LICENSE` after running `make deps`) for details.
 
 ---
 

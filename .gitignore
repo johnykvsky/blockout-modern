@@ -55,9 +55,10 @@ compile_commands.json
 .cache/
 
 # ==========================================
-# Local runtime and log files
+# Local runtime, notes, and log files
 # ==========================================
 highscore.txt
+TODO.md
 *.log
 *.tmp
 *.bak
